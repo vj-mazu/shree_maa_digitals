@@ -22,9 +22,12 @@ const Footer = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
             {/* Brand */}
             <div className="lg:col-span-1">
-              <div className="flex flex-col leading-none mb-8">
-                <span className="text-3xl font-normal text-white tracking-tighter">SHREE MAA</span>
-                <span className="text-[11px] tracking-[0.5em] text-white/40 font-normal uppercase">Digi Press</span>
+              <div className="flex items-center gap-4 mb-8">
+                <img src="/images/ganpati.jpg" alt="Logo" className="w-14 h-14 rounded-full border-2 border-white/10 shadow-xl" />
+                <div className="flex flex-col leading-none">
+                  <span className="text-2xl font-normal text-white tracking-tighter">SHREE MAA</span>
+                  <span className="text-[11px] tracking-[0.5em] text-white/40 font-normal uppercase">Digi Press</span>
+                </div>
               </div>
               <p className="text-sm text-white/50 leading-relaxed font-normal max-w-xs mb-8">
                 Premium digital printing & photo studio in Raichur. Preserving your finest memories with unmatched quality and precision.

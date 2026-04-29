@@ -35,18 +35,28 @@ const Navbar = () => {
       >
         <div className="max-w-[1536px] mx-auto px-6 sm:px-10 lg:px-16">
           <div className="flex items-center justify-between">
-            {/* Brand */}
-            <a href="#home" className="flex flex-col leading-none group relative z-10">
-              <span className={`text-xl md:text-3xl font-normal tracking-tighter transition-all duration-500 ${
-                scrolled ? 'text-[#1E325A]' : 'text-white'
-              }`}>
-                SHREE MAA
-              </span>
-              <span className={`text-[9px] md:text-[11px] tracking-[0.5em] font-normal uppercase transition-all duration-500 ${
-                scrolled ? 'text-[#1E325A]/40' : 'text-white/50'
-              }`}>
-                Digi Press
-              </span>
+            {/* Brand with Ganpati Logo */}
+            <a href="#home" className="flex items-center gap-4 group relative z-10">
+              <div className="relative">
+                <div className={`absolute inset-0 bg-white/20 blur-md rounded-full transition-opacity duration-500 ${scrolled ? 'opacity-0' : 'opacity-100'}`} />
+                <img 
+                  src="/images/ganpati.jpg" 
+                  alt="SHREE MAA Logo" 
+                  className="w-10 h-10 md:w-12 md:h-12 object-contain rounded-full border-2 border-white/20 relative z-10 shadow-lg group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <div className="flex flex-col leading-none">
+                <span className={`text-xl md:text-3xl font-normal tracking-tighter transition-all duration-500 ${
+                  scrolled ? 'text-[#1E325A]' : 'text-white'
+                }`}>
+                  SHREE MAA
+                </span>
+                <span className={`text-[9px] md:text-[11px] tracking-[0.5em] font-normal uppercase transition-all duration-500 ${
+                  scrolled ? 'text-[#1E325A]/40' : 'text-white/50'
+                }`}>
+                  Digi Press
+                </span>
+              </div>
             </a>
 
             {/* Desktop Links */}
@@ -98,9 +108,12 @@ const Navbar = () => {
           <motion.div initial={{ opacity: 0, x: '100%' }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: '100%' }} transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="fixed inset-0 z-[100] bg-white flex flex-col">
             <div className="flex justify-between items-center p-8">
-              <div className="flex flex-col leading-none">
-                <span className="text-2xl font-normal text-[#1E325A] tracking-tighter">SHREE MAA</span>
-                <span className="text-[10px] tracking-[0.5em] text-[#1E325A]/40 font-normal uppercase">Digi Press</span>
+              <div className="flex items-center gap-4">
+                <img src="/images/ganpati.jpg" alt="Logo" className="w-12 h-12 rounded-full border-2 border-[#1E325A]/10 shadow-md" />
+                <div className="flex flex-col leading-none">
+                  <span className="text-2xl font-normal text-[#1E325A] tracking-tighter">SHREE MAA</span>
+                  <span className="text-[10px] tracking-[0.5em] text-[#1E325A]/40 font-normal uppercase">Digi Press</span>
+                </div>
               </div>
               <button onClick={() => setIsOpen(false)} className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1E325A]/5" aria-label="Close menu">
                 <X className="w-6 h-6 text-[#1E325A]" />
