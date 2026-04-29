@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "Helvetica Regular";
+    src: url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.eot");
+    src: url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/a64ff11d2c24584c767f6257e880dc65.svg#Helvetica Regular")format("svg");
+}
+
+@layer base {
+  body {
+    @apply m-0 overflow-x-hidden bg-[#f0f0f0] text-[#5E6470] min-h-screen font-helvetica;
+  }
+  
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 50, 90, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 50, 90, 0.4);
+}
+
+::selection {
+  background: rgba(30, 50, 90, 0.15);
+  color: rgba(30, 50, 90, 0.95);
+}
+
+/* Glass Utilities */
+.glass {
+  @apply bg-white/40 backdrop-blur-[20px] border border-white/30;
+}
+
+.glass-strong {
+  @apply bg-white/60 backdrop-blur-[30px] border border-white/40;
+}
+
+/* Section padding */
+.section-padding {
+  @apply py-20 px-5 md:py-[120px] md:px-10 lg:py-[140px] lg:px-[60px];
+}
+
+/* RIVR Style Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
